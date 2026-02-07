@@ -115,6 +115,9 @@ button {
   font-size: 18px;
 }
 
+.counts img {
+  height: 64px;
+}
 
 .mainfon {
   position: absolute;
